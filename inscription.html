@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Darts GP France 2027 - Inscription</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="icon" href="/images/icon.svg" />
+    </head>
+    <body>
+        <!-- HEADER -->
+
+        <header>
+            <div class="header-content">
+                <div class="header-logo">
+                    <div class="logo-container">
+                        <img
+                            class="logo-img"
+                            src="images/logo.jpg"
+                            alt="Logo du Darts Grand Prix de France 2027"
+                        />
+                    </div>
+                    <span class="logo-text"
+                        >Darts Grand Prix de France 2027</span
+                    >
+                </div>
+                <nav class="header-nav">
+                    <ul>
+                        <li>
+                            <a href="index.html" class="nav-link">Accueil</a>
+                        </li>
+                        <li>
+                            <a href="inscription.html" class="nav-link active"
+                                >Inscription</a
+                            >
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- MAIN -->
+
+        <main>
+            <!-- SECTION INSCRIPTION -->
+
+            <section class="registration">
+                <div class="registration-content">
+                    <h2 class="title-section">Inscription</h2>
+                    <form action="#" method="post">
+                        <!-- INFO PERSO -->
+                        <fieldset class="fieldset-double">
+                            <legend>Informations personnelles</legend>
+                            <div class="champ">
+                                <label for="name">Nom *</label>
+                                <input
+                                    id="name"
+                                    name="name"
+                                    type="text"
+                                    required
+                                    aria-required="true"
+                                    minlength="2"
+                                    placeholder=" "
+                                />
+                            </div>
+                            <div class="champ">
+                                <label for="firstname">Prénom *</label>
+                                <input
+                                    id="firstname"
+                                    name="firstname"
+                                    type="text"
+                                    required
+                                    aria-required="true"
+                                    minlength="2"
+                                    placeholder=" "
+                                />
+                            </div>
+                            <div class="champ">
+                                <label for="email">Email *</label>
+                                <input
+                                    id="email"
+                                    name="email"
+                                    type="email"
+                                    required
+                                    aria-required="true"
+                                    placeholder="votre.email@exemple.com"
+                                    aria-describedby="aide-email"
+                                />
+                                <span id="aide-email" class="aide"
+                                    >Format : nom@domaine.fr</span
+                                >
+                            </div>
+                            <div class="champ">
+                                <label for="tel">Téléphone</label>
+                                <input
+                                    id="tel"
+                                    name="tel"
+                                    type="tel"
+                                    placeholder="0607080910"
+                                    aria-describedby="aide-tel"
+                                    pattern="0[1-9][0-9]{8}"
+                                    title="10 chiffres commençant par 01 à 09"
+                                />
+                                <span id="aide-tel" class="aide"
+                                    >Numéro français à 10 chiffres, commençant
+                                    par 01 à 09, sans espaces.</span
+                                >
+                            </div>
+                        </fieldset>
+
+                        <!-- PARTICIPATION -->
+                        <fieldset class="fieldset-simple">
+                            <legend>Participation</legend>
+                            <div class="champ">
+                                <label for="ticket">Type de billet</label>
+                                <select
+                                    id="ticket"
+                                    name="ticket"
+                                    required
+                                    aria-required="true"
+                                >
+                                    <option value="">
+                                        Sélectionnez votre type de billet
+                                    </option>
+                                    <option value="debout">
+                                        Placement libre - debout
+                                    </option>
+                                    <option value="assis">
+                                        Place en tribune - assis
+                                    </option>
+                                </select>
+                            </div>
+
+                            <span>Sessions souhaitées *</span>
+                            <div class="checkbox">
+                                <input
+                                    type="checkbox"
+                                    name="session"
+                                    id="vendredi"
+                                    value="vendredi"
+                                />
+                                <label for="vendredi">Vendredi soir</label>
+                            </div>
+                            <div class="checkbox">
+                                <input
+                                    type="checkbox"
+                                    name="session"
+                                    id="samedi"
+                                    value="samedi"
+                                />
+                                <label for="vendredi">Samedi soir</label>
+                            </div>
+                            <div class="checkbox">
+                                <input
+                                    type="checkbox"
+                                    name="session"
+                                    id="dimanche"
+                                    value="dimanche"
+                                />
+                                <label for="vendredi">Dimanche soir</label>
+                            </div>
+                        </fieldset>
+
+                        <!-- REPAS -->
+                        <fieldset class="fieldset-simple">
+                            <legend>Options repas</legend>
+                            <span>Formule repas</span>
+                            <div class="radio">
+                                <input
+                                    type="radio"
+                                    name="repas"
+                                    id="repas-non"
+                                    value="non"
+                                />
+                                <label for="repas-non">Sans repas</label>
+                            </div>
+
+                            <div class="radio">
+                                <input
+                                    type="radio"
+                                    name="repas"
+                                    id="repas-oui"
+                                    value="basic"
+                                />
+                                <label for="repas-oui">Avec repas</label>
+                            </div>
+
+                            <div class="radio">
+                                <input
+                                    type="radio"
+                                    name="repas"
+                                    id="repas-premium"
+                                    value="premium"
+                                />
+                                <label for="repas-premium"
+                                    >Formule premium</label
+                                >
+                            </div>
+
+                            <div class="restriction">
+                                <label for="food"
+                                    >Restrictions alimentaires</label
+                                >
+                                <textarea
+                                    id="food"
+                                    name="food"
+                                    cols="70"
+                                    rows="5"
+                                    placeholder="Ex. : végétarien, sans gluten, allergie aux arachides…"
+                                ></textarea>
+                            </div>
+                        </fieldset>
+
+                        <!-- VALIDATION -->
+                        <fieldset class="fieldset-simple">
+                            <legend>Validation</legend>
+                            <div class="checkbox">
+                                <input
+                                    type="checkbox"
+                                    id="cgu"
+                                    name="cgu"
+                                    value="oui"
+                                    required
+                                    aria-required="true"
+                                />
+                                <label for="cgu">J'accepte les CGU *</label>
+                            </div>
+                            <button type="submit" class="btn btn-valid">
+                                Valider mon inscription
+                            </button>
+                        </fieldset>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER -->
+
+        <footer>
+            <div class="footer-content">
+                <div class="contact">
+                    <h4>Nous contacter</h4>
+                    <div class="footer-links">
+                        <a
+                            href="mailto:grandprix2027@france.com"
+                            class="contact-link"
+                            >✉️ grandprix2027@france.com</a
+                        >
+                        <a href="tel:0302010203" class="contact-link"
+                            >📞 03 02 01 02 03</a
+                        >
+                    </div>
+                </div>
+                <p>© 2026 - Darts Grand Prix de France 2027</p>
+            </div>
+        </footer>
+    </body>
+</html>
